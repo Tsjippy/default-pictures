@@ -7,7 +7,7 @@ use TSJIPPY;
 /**
  * Plugin Name:          Tsjippy Default Pictures
  * Description:          This plugin allows you to set a default picture for each category on the website.<br>This picture will be used in case content gets created with this category set and no featured image is set.
- * Version:              10.7.7
+ * Version:              10.7.8
  * Author:               Ewald Harmsen
  * AuthorURI:            harmsenopmissie.nl
  * Requires at least:    7.0
